@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.contacts.app-debug-23:/layout_activity_main.xml.flat",
+        "source": "com.example.contacts.app-main-25:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Lazher\\.gradle\\daemon\\9.3.0\\com.example.contacts.app-debug-23:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Lazher\\.gradle\\daemon\\9.3.0\\com.example.contacts.app-main-25:\\layout\\activity_main.xml"
+    }
+]

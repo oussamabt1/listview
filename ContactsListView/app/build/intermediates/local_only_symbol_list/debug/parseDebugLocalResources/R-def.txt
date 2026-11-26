@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+id btnAjouter
+id btnModifier
+id etContact
+id lvContacts
+layout activity_main
+string app_name
+string btn_ajouter
+string btn_modifier
+string btn_non
+string btn_oui
+string hint_contact
+string msg_aucune_selection
+string msg_doublon
+string msg_nom_vide
+string msg_suppression
+string titre_suppression

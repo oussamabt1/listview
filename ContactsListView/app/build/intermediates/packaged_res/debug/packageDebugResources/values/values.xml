@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts</string>
+    <string name="btn_ajouter">Ajouter</string>
+    <string name="btn_modifier">Modifier</string>
+    <string name="btn_non">Annuler</string>
+    <string name="btn_oui">Supprimer</string>
+    <string name="hint_contact">Sélectionnez un contact à modifier</string>
+    <string name="msg_aucune_selection">Sélectionnez d\'abord un contact</string>
+    <string name="msg_doublon">Ce contact existe déjà</string>
+    <string name="msg_nom_vide">Le nom ne peut pas être vide</string>
+    <string name="msg_suppression">Voulez-vous supprimer « %1$s » ?</string>
+    <string name="titre_suppression">Supprimer le contact</string>
+</resources>
